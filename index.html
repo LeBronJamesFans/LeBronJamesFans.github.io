@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Tai Man Chan | Sample Student Website</title>
+<title>[Your Name] | Student Website</title>
 <style>
   :root{
     --bg:#ffffff; --panel:#f6f8fa; --text:#1f2328; --muted:#59636e; --line:#d8dee4;
@@ -17,7 +17,6 @@
   body{margin:0;background:var(--bg);color:var(--text);
     font:16px/1.6 -apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}
   a{color:var(--accent);text-decoration:none} a:hover{text-decoration:underline}
-  .sample{background:#fff4d6;color:#5c4400;text-align:center;font-size:13px;padding:6px 16px}
   nav{position:sticky;top:0;background:var(--bg);border-bottom:1px solid var(--line);z-index:5}
   nav .wrap{display:flex;gap:20px;align-items:center;overflow-x:auto;padding:12px 16px;max-width:1040px;margin:0 auto}
   nav .brand{font-weight:700;color:var(--text);white-space:nowrap;margin-right:auto}
@@ -66,10 +65,16 @@
 </head>
 <body>
 
-<div class="sample">Sample website for ACCT3112 students. The person, employers and all <span class="ph">[bracketed]</span> numbers are fictional placeholders.</div>
+<!-- ============================================================
+     占位符说明：所有黄色高亮的 [xxx] 都要替换成你自己的信息。
+     - [Your Name] 换成你的名字（或匿名昵称）
+     - LeBronJamesFans 换成你的 GitHub 用户名（全文替换）
+     - 不需要的板块（如 Experience）可以直接整段删除
+     - 想放照片：把下面 avatar 那一行换成 <img src="photo.jpg" ...>
+     ============================================================ -->
 
 <nav><div class="wrap">
-  <a class="brand" href="#top">Tai Man Chan</a>
+  <a class="brand" href="#top">[Your Name]</a>
   <a href="#experience">Experience</a>
   <a href="#projects">Projects</a>
   <a href="#leadership">Leadership</a>
@@ -80,16 +85,16 @@
 <div class="layout" id="top">
   <!-- 1. Photo + short profile (sidebar, like Minimal Mistakes) -->
   <aside>
-    <div class="avatar" aria-hidden="true">TC</div>
+    <div class="avatar" aria-hidden="true">YN</div>
     <div>
-      <h2>Tai Man Chan</h2>
-      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, 2027</p>
+      <h2>[Your Name]</h2>
+      <p>BBA (Accounting &amp; Finance)<br>The University of Hong Kong, <span class="ph">[2027]</span></p>
       <p>Hong Kong</p>
     </div>
     <ul>
       <li><a href="#">Résumé (PDF)</a></li>
       <li><a href="#">LinkedIn</a></li>
-      <li><a href="#">GitHub</a></li>
+      <li><a href="https://github.com/LeBronJamesFans">GitHub</a></li>
       <li><a href="#contact">Email</a></li>
     </ul>
   </aside>
@@ -97,7 +102,7 @@
   <main>
     <!-- 2 + 3. Hero line and buttons -->
     <section>
-      <h1>Hi, I'm Tai Man.</h1>
+      <h1>Hi, I'm <span class="ph">[first name]</span>.</h1>
       <p class="lead">Final-year Accounting &amp; Finance student at HKU. I use R and SQL to turn financial data into clear answers for audit and investment decisions.</p>
       <ul class="targets">
         <li>Audit &amp; Assurance</li>
@@ -111,63 +116,41 @@
       </div>
     </section>
 
-    <!-- 4. Experience -->
+    <!-- 4. Experience（没有实习经历的话整段删掉即可） -->
     <section id="experience">
       <h3 class="sec">Experience</h3>
       <div class="item">
-        <div class="item-head"><h4>[Big Four firm], Audit Summer Analyst</h4><span class="when">June to August 2026</span></div>
+        <div class="item-head"><h4>[Company], [Role]</h4><span class="when">[Month Year to Month Year]</span></div>
         <ul>
-          <li>Built an Excel and Power BI dashboard that cut monthly reporting time by <span class="ph">[X]%</span>.</li>
-          <li>Tested journal entries for <span class="ph">[N]</span> client accounts using data analytics procedures.</li>
-        </ul>
-      </div>
-      <div class="item">
-        <div class="item-head"><h4>[Local bank], Finance Intern</h4><span class="when">June to August 2025</span></div>
-        <ul>
-          <li>Reconciled <span class="ph">[N]+</span> loan records and documented exceptions for the credit team.</li>
+          <li>[What you did and what it achieved, e.g. Built a dashboard that cut reporting time by X%.]</li>
+          <li>[Second bullet point, or delete this line.]</li>
         </ul>
       </div>
     </section>
 
-    <!-- 5. Projects (course work reframed as analysis) -->
+    <!-- 5. Projects：你的 final project 卡片，两个链接都要能点开 -->
     <section id="projects">
       <h3 class="sec">Projects</h3>
       <div class="cards">
         <article class="card">
-          <h4>Analyzing Congressional Trading</h4>
-          <div class="tags"><span>R</span><span>tidyverse</span><span>ggplot2</span><span>event study</span></div>
-          <p>Do U.S. lawmakers' stock trades earn abnormal returns? I matched disclosed trades to stock returns and measured performance after each trade.</p>
-          <p><strong>Finding:</strong> <span class="ph">[one-sentence result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
+          <h4>Corporate Innovation and Stock Returns</h4>
+          <div class="tags"><span>R</span><span>tidyverse</span><span>regression</span><span>financial data</span></div>
+          <p>Do firms that innovate more earn higher stock returns? I linked firm-level innovation measures to subsequent returns and tested the relationship.</p>
+          <p><strong>Finding:</strong> <span class="ph">[one-sentence result from your analysis]</span></p>
+          <div class="links"><a href="https://LeBronJamesFans.github.io/corporate-innovation-stock-returns/">Live report</a><a href="https://github.com/LeBronJamesFans/corporate-innovation-stock-returns">Code on GitHub</a></div>
         </article>
-        <article class="card">
-          <h4>Predicting Loan Default</h4>
-          <div class="tags"><span>R</span><span>glmnet</span><span>random forest</span></div>
-          <p>Which borrowers default? I compared logistic regression and random-forest models on peer-to-peer lending data.</p>
-          <p><strong>Finding:</strong> out-of-sample AUC of <span class="ph">[your result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
-        </article>
-        <article class="card">
-          <h4>Detecting Earnings Management with Accruals</h4>
-          <div class="tags"><span>R</span><span>panel data</span><span>regression</span></div>
-          <p>Can accruals flag firms that manage earnings? I estimated discretionary accruals for U.S. public firms and studied the outliers.</p>
-          <p><strong>Finding:</strong> <span class="ph">[one-sentence result]</span></p>
-          <div class="links"><a href="#">Live report</a><a href="#">Code on GitHub</a></div>
-        </article>
+        <!-- 以后可以把其他课程项目做成更多卡片加在这里 -->
       </div>
     </section>
 
-    <!-- 6. Leadership -->
+    <!-- 6. Leadership（没有的话整段删掉即可） -->
     <section id="leadership">
       <h3 class="sec">Leadership</h3>
       <div class="item">
-        <div class="item-head"><h4>Vice President, [University society]</h4><span class="when">2025 to 2026</span></div>
+        <div class="item-head"><h4>[Role], [Society or competition]</h4><span class="when">[Year]</span></div>
         <ul>
-          <li>Led a committee of <span class="ph">[N]</span> and organised events for <span class="ph">[N]</span> students.</li>
+          <li>[What you organised or achieved, or delete this line.]</li>
         </ul>
-      </div>
-      <div class="item">
-        <div class="item-head"><h4>Finalist, [Case competition]</h4><span class="when">2025</span></div>
       </div>
     </section>
 
@@ -184,11 +167,11 @@
     <!-- 8. Contact -->
     <section id="contact">
       <h3 class="sec">Contact</h3>
-      <p>I'm looking for graduate roles starting in 2027. The fastest way to reach me is by email: <a href="#">name@example.com</a></p>
+      <p>I'm looking for graduate roles starting in <span class="ph">[2027]</span>. The fastest way to reach me is by email: <a href="#">[your.email@example.com]</a></p>
     </section>
   </main>
 </div>
 
-<footer>Built with GitHub Pages. Last updated <span class="ph">[month year]</span>.</footer>
+<footer>Built with GitHub Pages. Last updated <span class="ph">[December 2026]</span>.</footer>
 </body>
 </html>
